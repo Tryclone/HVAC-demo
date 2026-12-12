@@ -6,8 +6,6 @@
 
 <title>Carolina Comfort HVAC | AI Receptionist Demo</title>
 
-
-
 <style>
 :root{
   --bg:#07111a;
@@ -167,6 +165,7 @@ header{
   color:#8295a3;
   margin-top:15px;
 }
+
 /* CUSTOM HVAC VOICE DEMO */
 
 .custom-voice-demo{
@@ -223,12 +222,10 @@ header{
   letter-spacing:.025em;
   cursor:pointer;
   padding:13px 16px;
-
   display:flex;
   align-items:center;
   justify-content:center;
   gap:10px;
-
   box-shadow:0 5px 20px #42b9ff22;
   transition:.2s ease;
 }
@@ -258,24 +255,20 @@ header{
 }
 
 @keyframes hvacArrowBounce{
-
   0%,100%{
     transform:translateY(0);
   }
-
   50%{
     transform:translateY(5px);
   }
-
 }
 
 @media(prefers-reduced-motion:reduce){
-
   .down-arrow{
     animation:none;
   }
-
 }
+
 /* TEST SECTION */
 
 .test-section{
@@ -428,46 +421,37 @@ footer{
 /* RESPONSIVE */
 
 @media(max-width:760px){
-
   .grid{
     grid-template-columns:repeat(2,1fr);
   }
-
   .test-grid{
     grid-template-columns:1fr;
   }
-
 }
 
 @media(max-width:500px){
-
   .grid{
     grid-template-columns:1fr;
   }
-
   .hero{
     padding-top:52px;
   }
-
   .voice,
   .cta,
   .break-section{
     padding:25px;
   }
-
   .hero h1{
     font-size:48px;
   }
-
   .nav{
     align-items:flex-start;
   }
-
   .tag{
     font-size:10px;
   }
-
 }
+
 /* HVAC ESTIMATE + LEAD CAPTURE */
 
 .section{
@@ -710,27 +694,21 @@ footer{
 }
 
 @media(max-width:760px){
-
   .field-grid{
     grid-template-columns:1fr;
   }
-
   .field.full{
     grid-column:auto;
   }
-
 }
 
 @media(max-width:500px){
-
   .section-card{
     padding:25px;
   }
-
   .section-title{
     font-size:32px;
   }
-
 }
 </style>
 </head>
@@ -748,7 +726,6 @@ footer{
     </div>
   </div>
 </header>
-
 
 <main>
 
@@ -778,7 +755,6 @@ footer{
   </div>
 
 </section>
-
 
 <!-- VOICE DEMO -->
 
@@ -848,7 +824,6 @@ footer{
 
 </section>
 
-
 <!-- FEATURES -->
 
 <section class="test-section wrap">
@@ -866,7 +841,6 @@ footer{
     </p>
 
   </div>
-
 
   <div class="grid">
 
@@ -887,7 +861,6 @@ footer{
 
     </div>
 
-
     <div class="card">
 
       <div class="icon">
@@ -905,7 +878,6 @@ footer{
 
     </div>
 
-
     <div class="card">
 
       <div class="icon">
@@ -922,7 +894,6 @@ footer{
       </p>
 
     </div>
-
 
     <div class="card">
 
@@ -944,7 +915,6 @@ footer{
   </div>
 
 </section>
-
 
 <!-- INSTANT HVAC ESTIMATE -->
 
@@ -1013,7 +983,6 @@ footer{
 
         </div>
 
-
         <div
           class="field"
           id="system-size-field"
@@ -1053,7 +1022,6 @@ footer{
 
         </div>
 
-
         <div
           class="field"
           id="efficiency-field"
@@ -1084,7 +1052,6 @@ footer{
           </select>
 
         </div>
-
 
         <div class="field full">
 
@@ -1130,7 +1097,6 @@ footer{
 
         </div>
 
-
         <div class="field full">
 
           <label for="urgency">
@@ -1165,7 +1131,6 @@ footer{
 
       </div>
 
-
       <button
         class="primary-button"
         type="submit">
@@ -1175,7 +1140,6 @@ footer{
       </button>
 
     </form>
-
 
     <div
       id="estimate-result"
@@ -1192,7 +1156,6 @@ footer{
       </div>
 
       <p id="estimate-explanation"></p>
-
 
       <div
         id="quote-cta"
@@ -1263,7 +1226,6 @@ footer{
 
         </div>
 
-
         <div class="field">
 
           <label for="lead-phone">
@@ -1278,7 +1240,6 @@ footer{
 
         </div>
 
-
         <div class="field">
 
           <label for="lead-email">
@@ -1292,7 +1253,6 @@ footer{
             required>
 
         </div>
-
 
         <div class="field">
 
@@ -1328,7 +1288,6 @@ footer{
 
         </div>
 
-
         <div class="field full">
 
           <label for="lead-address">
@@ -1343,7 +1302,6 @@ footer{
 
         </div>
 
-
         <div class="field full">
 
           <label for="lead-details">
@@ -1352,13 +1310,11 @@ footer{
 
           <textarea
             id="lead-details"
-            placeholder="Tell us anything else about the problem or project.">
-          </textarea>
+            placeholder="Tell us anything else about the problem or project."></textarea>
 
         </div>
 
       </div>
-
 
       <button
         id="lead-submit-button"
@@ -1368,7 +1324,6 @@ footer{
         SEND MY QUOTE REQUEST
 
       </button>
-
 
       <div
         id="lead-form-message"
@@ -1395,7 +1350,6 @@ footer{
     Don't just ask the easy questions. Pretend you're a real customer
     and put the AI receptionist through its paces.
   </p>
-
 
   <div class="test-grid">
 
@@ -1433,7 +1387,6 @@ footer{
 
 </section>
 
-
 <!-- BUSINESS CTA -->
 
 <section class="cta wrap">
@@ -1457,10 +1410,6 @@ footer{
 
 </main>
 
-
-
-
-
 <footer>
 
   Demonstration website created by Valentine's Services.<br>
@@ -1469,6 +1418,7 @@ footer{
   not represented as a Valentine's Services client.
 
 </footer>
+
 <script type="module">
 
   import Vapi from "https://esm.sh/@vapi-ai/web";
@@ -1483,7 +1433,6 @@ footer{
   let callActive = false;
 
   function setButtonStarting(){
-
     talkButton.innerHTML = `
       <svg
         class="hvac-mic-icon"
@@ -1494,21 +1443,16 @@ footer{
         stroke-linecap="round"
         stroke-linejoin="round"
         aria-hidden="true">
-
         <rect x="8" y="3" width="8" height="12" rx="4"></rect>
         <path d="M5 11a7 7 0 0 0 14 0"></path>
         <path d="M12 18v3"></path>
         <path d="M9 21h6"></path>
-
       </svg>
-
       CONNECTING...
     `;
-
   }
 
   function setButtonActive(){
-
     talkButton.innerHTML = `
       <svg
         class="hvac-mic-icon"
@@ -1519,24 +1463,18 @@ footer{
         stroke-linecap="round"
         stroke-linejoin="round"
         aria-hidden="true">
-
         <rect x="8" y="3" width="8" height="12" rx="4"></rect>
         <path d="M5 11a7 7 0 0 0 14 0"></path>
         <path d="M12 18v3"></path>
         <path d="M9 21h6"></path>
-
       </svg>
-
       END CALL
     `;
-
     talkButton.style.background = "#ffb84d";
     talkButton.style.color = "#07111a";
-
   }
 
   function setButtonReady(){
-
     talkButton.innerHTML = `
       <svg
         class="hvac-mic-icon"
@@ -1547,619 +1485,273 @@ footer{
         stroke-linecap="round"
         stroke-linejoin="round"
         aria-hidden="true">
-
         <rect x="8" y="3" width="8" height="12" rx="4"></rect>
         <path d="M5 11a7 7 0 0 0 14 0"></path>
         <path d="M12 18v3"></path>
         <path d="M9 21h6"></path>
-
       </svg>
-
       CLICK HERE to TALK
     `;
-
     talkButton.style.background = "";
     talkButton.style.color = "";
-
   }
 
   vapi.on("call-start", () => {
-
     callActive = true;
-
     setButtonActive();
-
     status.textContent =
       "You're connected. Start talking — the AI receptionist is listening.";
-
   });
 
   vapi.on("call-end", () => {
-
     callActive = false;
-
     setButtonReady();
-
     status.textContent =
       "Call ended. Ready to try it again.";
-
   });
 
   vapi.on("error", (error) => {
-
     console.error("Vapi error:", error);
-
     callActive = false;
-
     setButtonReady();
-
     status.textContent =
       "There was a problem starting the call. Please try again.";
-
   });
 
   talkButton.addEventListener("click", async () => {
-
     if(callActive){
-
       await vapi.stop();
-
       return;
-
     }
 
     setButtonStarting();
-
-    status.textContent =
-      "Connecting to the AI receptionist...";
+    status.textContent = "Connecting to the AI receptionist...";
 
     try{
-
       await vapi.start(assistantId);
-
     }catch(error){
-
       console.error("Unable to start Vapi call:", error);
-
       callActive = false;
-
       setButtonReady();
-
       status.textContent =
         "The call couldn't be started. Please try again.";
-
     }
-
   });
 
-/* HVAC ESTIMATE + LEAD CAPTURE */
+  /* HVAC ESTIMATE + LEAD CAPTURE */
 
-const estimateForm = document.getElementById("hvac-estimate-form");
+  const WEBHOOK_URL = "https://hook.us2.make.com/wepej2kamlqikitg8hzip7iwrknc5bzq";
 
-const serviceField = document.getElementById("service");
+  const estimateForm = document.getElementById("hvac-estimate-form");
+  const serviceField = document.getElementById("service");
+  const systemSizeField = document.getElementById("system-size-field");
+  const efficiencyField = document.getElementById("efficiency-field");
+  const systemSizeSelect = document.getElementById("systemSize");
+  const efficiencySelect = document.getElementById("efficiency");
+  const estimateResult = document.getElementById("estimate-result");
+  const estimateRange = document.getElementById("estimate-range");
+  const estimateExplanation = document.getElementById("estimate-explanation");
+  const quoteCta = document.getElementById("quote-cta");
+  const requestQuoteButton = document.getElementById("request-quote-button");
+  const leadSection = document.getElementById("quote");
+  const leadSummary = document.getElementById("lead-summary");
+  const leadForm = document.getElementById("hvac-lead-form");
+  const leadSubmitButton = document.getElementById("lead-submit-button");
+  const leadFormMessage = document.getElementById("lead-form-message");
 
-const systemSizeField =
-  document.getElementById("system-size-field");
+  let estimateData = null;
 
-const efficiencyField =
-  document.getElementById("efficiency-field");
+  const replacementServices = [
+    "AC Replacement",
+    "Furnace Replacement",
+    "Complete HVAC Replacement",
+    "New HVAC Installation"
+  ];
 
-const systemSizeSelect =
-  document.getElementById("systemSize");
+  function updateReplacementFields(){
+    const needsSystemDetails = replacementServices.includes(serviceField.value);
 
-const efficiencySelect =
-  document.getElementById("efficiency");
+    systemSizeField.style.display = needsSystemDetails ? "" : "none";
+    efficiencyField.style.display = needsSystemDetails ? "" : "none";
 
-const estimateResult =
-  document.getElementById("estimate-result");
+    systemSizeSelect.required = needsSystemDetails;
+    efficiencySelect.required = needsSystemDetails;
 
-const estimateRange =
-  document.getElementById("estimate-range");
-
-const estimateExplanation =
-  document.getElementById("estimate-explanation");
-
-const quoteCta =
-  document.getElementById("quote-cta");
-
-const requestQuoteButton =
-  document.getElementById("request-quote-button");
-
-const leadSection =
-  document.getElementById("quote");
-
-const leadSummary =
-  document.getElementById("lead-summary");
-
-const leadForm =
-  document.getElementById("hvac-lead-form");
-
-const leadSubmitButton =
-  document.getElementById("lead-submit-button");
-
-const leadFormMessage =
-  document.getElementById("lead-form-message");
-
-
-let estimateData = null;
-
-
-const replacementServices = [
-  "AC Replacement",
-  "Furnace Replacement",
-  "Complete HVAC Replacement",
-  "New HVAC Installation"
-];
-
-
-function updateReplacementFields(){
-
-  const needsSystemDetails =
-    replacementServices.includes(serviceField.value);
-
-  systemSizeField.style.display =
-    needsSystemDetails ? "" : "none";
-
-  efficiencyField.style.display =
-    needsSystemDetails ? "" : "none";
-
-  systemSizeSelect.required =
-    needsSystemDetails;
-
-  efficiencySelect.required =
-    needsSystemDetails;
-
-
-  if(!needsSystemDetails){
-
-    systemSizeSelect.value = "";
-
-    efficiencySelect.value = "";
-
+    if(!needsSystemDetails){
+      systemSizeSelect.value = "";
+      efficiencySelect.value = "";
+    }
   }
 
-}
+  serviceField.addEventListener("change", updateReplacementFields);
 
+  function calculateEstimate(){
+    const service = serviceField.value;
+    const systemSize = systemSizeSelect.value;
+    const efficiency = efficiencySelect.value;
 
-serviceField.addEventListener(
-  "change",
-  updateReplacementFields
-);
+    /* REPAIR */
+    if(
+      service === "AC Repair" ||
+      service === "Heating/Furnace Repair"
+    ){
+      return {
+        range: "$89 – $500+",
+        explanation:
+          "This is a ballpark demonstration range. Actual repair costs depend on the equipment, problem, parts and labor required."
+      };
+    }
 
+    /* MAINTENANCE */
+    if(service === "Maintenance/Tune-Up"){
+      return {
+        range: "Service pricing varies",
+        explanation:
+          "This demonstration does not assign a fixed maintenance price. A real HVAC business could customize this section with its own maintenance or tune-up pricing."
+      };
+    }
 
-function calculateEstimate(){
+    /* REPLACEMENT / INSTALLATION */
+    let low = 6000;
+    let high = 9500;
 
-  const service =
-    serviceField.value;
+    if(systemSize === "1.5–2 Ton"){
+      low = 5500;
+      high = 8500;
+    }else if(systemSize === "2.5–3 Ton"){
+      low = 6000;
+      high = 9500;
+    }else if(systemSize === "3.5–4 Ton"){
+      low = 7500;
+      high = 11500;
+    }else if(systemSize === "4.5–5 Ton"){
+      low = 9000;
+      high = 14000;
+    }else if(systemSize === "Not Sure"){
+      low = 6000;
+      high = 14000;
+    }
 
-  const systemSize =
-    systemSizeSelect.value;
-
-  const efficiency =
-    efficiencySelect.value;
-
-
-  /* REPAIR */
-
-  if(
-    service === "AC Repair" ||
-    service === "Heating/Furnace Repair"
-  ){
+    /* HIGH EFFICIENCY */
+    if(efficiency === "High Efficiency"){
+      low = Math.max(low, 12000);
+      high = Math.max(high, 15000);
+    }
 
     return {
-
-      range:"$89 – $500+",
-
+      range: "$" + low.toLocaleString() + " – $" + high.toLocaleString(),
       explanation:
-        "This is a ballpark demonstration range. Actual repair costs depend on the equipment, problem, parts and labor required."
-
+        "This is a ballpark demonstration range. Actual pricing depends on equipment, installation requirements, property conditions and other project-specific factors."
     };
-
   }
 
-
-  /* MAINTENANCE */
-
-  if(
-    service === "Maintenance/Tune-Up"
-  ){
-
-    return {
-
-      range:"Service pricing varies",
-
-      explanation:
-        "This demonstration does not assign a fixed maintenance price. A real HVAC business could customize this section with its own maintenance or tune-up pricing."
-
-    };
-
-  }
-
-
-  /* REPLACEMENT / INSTALLATION */
-
-  let low = 6000;
-
-  let high = 9500;
-
-
-  if(systemSize === "1.5–2 Ton"){
-
-    low = 5500;
-    high = 8500;
-
-  }
-
-  else if(systemSize === "2.5–3 Ton"){
-
-    low = 6000;
-    high = 9500;
-
-  }
-
-  else if(systemSize === "3.5–4 Ton"){
-
-    low = 7500;
-    high = 11500;
-
-  }
-
-  else if(systemSize === "4.5–5 Ton"){
-
-    low = 9000;
-    high = 14000;
-
-  }
-
-  else if(systemSize === "Not Sure"){
-
-    low = 6000;
-    high = 14000;
-
-  }
-
-
-  /* HIGH EFFICIENCY */
-
-  if(
-    efficiency === "High Efficiency"
-  ){
-
-    low = Math.max(low,12000);
-
-    high = Math.max(high,15000);
-
-  }
-
-
-  return {
-
-    range:
-      "$" +
-      low.toLocaleString() +
-      " – $" +
-      high.toLocaleString(),
-
-    explanation:
-      "This is a ballpark demonstration range. Actual pricing depends on equipment, installation requirements, property conditions and other project-specific factors."
-
-  };
-
-}
-
-
-estimateForm.addEventListener(
-  "submit",
-  (event) => {
-
+  estimateForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
+    const service = serviceField.value;
+    const situation = document.getElementById("situation").value;
+    const urgency = document.getElementById("urgency").value;
+    const systemSize = systemSizeSelect.value || "N/A";
+    const efficiency = efficiencySelect.value || "N/A";
 
-    const service =
-      serviceField.value;
-
-    const situation =
-      document.getElementById(
-        "situation"
-      ).value;
-
-    const urgency =
-      document.getElementById(
-        "urgency"
-      ).value;
-
-    const systemSize =
-      systemSizeSelect.value ||
-      "N/A";
-
-    const efficiency =
-      efficiencySelect.value ||
-      "N/A";
-
-
-    const result =
-      calculateEstimate();
-
+    const result = calculateEstimate();
 
     estimateData = {
-
       service,
-
       situation,
-
       urgency,
-
       systemSize,
-
       efficiency,
-
-      estimatedRange:
-        result.range
-
+      estimatedRange: result.range
     };
 
+    estimateRange.textContent = result.range;
+    estimateExplanation.textContent = result.explanation;
 
-    estimateRange.textContent =
-      result.range;
-
-
-    estimateExplanation.textContent =
-      result.explanation;
-
-
-    estimateResult.classList.add(
-      "show"
-    );
-
-
-    quoteCta.classList.add(
-      "show"
-    );
-
+    estimateResult.classList.add("show");
+    quoteCta.classList.add("show");
 
     setTimeout(() => {
-
       estimateResult.scrollIntoView({
-        behavior:"smooth",
-        block:"center"
+        behavior: "smooth",
+        block: "center"
       });
+    }, 50);
+  });
 
-    },50);
+  requestQuoteButton.addEventListener("click", () => {
+    leadSection.classList.add("show");
 
-  }
-);
-
-
-requestQuoteButton.addEventListener(
-  "click",
-  () => {
-
-    if(!estimateData){
-
-      return;
-
+    if(estimateData){
+      leadSummary.innerHTML =
+        `<strong>Selected Estimate:</strong> ${estimateData.service} (${estimateData.estimatedRange}) &bull; ` +
+        `<strong>Situation:</strong> ${estimateData.situation} &bull; ` +
+        `<strong>Urgency:</strong> ${estimateData.urgency}`;
     }
 
-
-    leadSummary.innerHTML = `
-
-      <strong>Your demonstration estimate:</strong>
-      ${estimateData.estimatedRange}
-
-      <br>
-
-      <strong>Service:</strong>
-      ${estimateData.service}
-
-      ${
-        estimateData.systemSize !== "N/A"
-        ? ` · <strong>System:</strong>
-           ${estimateData.systemSize}`
-        : ""
-      }
-
-      ${
-        estimateData.efficiency !== "N/A"
-        ? ` · <strong>Efficiency:</strong>
-           ${estimateData.efficiency}`
-        : ""
-      }
-
-    `;
-
-
-    leadSection.classList.add(
-      "show"
-    );
-
-
     setTimeout(() => {
-
       leadSection.scrollIntoView({
-        behavior:"smooth",
-        block:"start"
+        behavior: "smooth",
+        block: "start"
       });
+    }, 50);
+  });
 
-    },50);
-
-  }
-);
-
-
-leadForm.addEventListener(
-  "submit",
-  async (event) => {
-
+  leadForm.addEventListener("submit", async (event) => {
     event.preventDefault();
 
+    leadSubmitButton.disabled = true;
+    leadSubmitButton.textContent = "SENDING...";
+    leadFormMessage.className = "form-message";
 
-    if(!estimateData){
-
-      leadFormMessage.className =
-        "form-message show error";
-
-      leadFormMessage.textContent =
-        "Please complete the estimate first.";
-
-      return;
-
-    }
-
-
-    leadSubmitButton.disabled =
-      true;
-
-    leadSubmitButton.textContent =
-      "SENDING...";
-
-
-    leadFormMessage.className =
-      "form-message";
-
-    leadFormMessage.textContent =
-      "";
-
-
-    const data = {
-
-      name:
-        document.getElementById(
-          "lead-name"
-        ).value.trim(),
-
-      phone:
-        document.getElementById(
-          "lead-phone"
-        ).value.trim(),
-
-      email:
-        document.getElementById(
-          "lead-email"
-        ).value.trim(),
-
-      address:
-        document.getElementById(
-          "lead-address"
-        ).value.trim(),
-
-      timeline:
-        document.getElementById(
-          "lead-timeframe"
-        ).value,
-
-      details:
-        document.getElementById(
-          "lead-details"
-        ).value.trim(),
-
-      service:
-        estimateData.service,
-
-      situation:
-        estimateData.situation,
-
-      urgency:
-        estimateData.urgency,
-
-      systemSize:
-        estimateData.systemSize,
-
-      efficiency:
-        estimateData.efficiency,
-
-      estimatedRange:
-        estimateData.estimatedRange,
-
-      timestamp:
-        new Date().toLocaleString()
-
+    const payload = {
+      name: document.getElementById("lead-name").value.trim(),
+      phone: document.getElementById("lead-phone").value.trim(),
+      email: document.getElementById("lead-email").value.trim(),
+      timeframe: document.getElementById("lead-timeframe").value,
+      address: document.getElementById("lead-address").value.trim(),
+      details: document.getElementById("lead-details").value.trim(),
+      service: estimateData ? estimateData.service : "Direct Inquiry",
+      estimatedRange: estimateData ? estimateData.estimatedRange : "N/A",
+      situation: estimateData ? estimateData.situation : "N/A",
+      systemSize: estimateData ? estimateData.systemSize : "N/A",
+      efficiency: estimateData ? estimateData.efficiency : "N/A",
+      notes:
+        `Range: ${estimateData ? estimateData.estimatedRange : "N/A"} | ` +
+        `Situation: ${estimateData ? estimateData.situation : "N/A"} | ` +
+        `Timeframe: ${document.getElementById("lead-timeframe").value} | ` +
+        `Address: ${document.getElementById("lead-address").value.trim()} | ` +
+        `Details: ${document.getElementById("lead-details").value.trim() || "None"}`
     };
 
-
     try{
+      const response = await fetch(WEBHOOK_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+      });
 
-      const response =
-        await fetch(
-          "/.netlify/functions/send-telegram",
-          {
-            method:"POST",
-
-            headers:{
-              "Content-Type":
-                "application/json"
-            },
-
-            body:
-              JSON.stringify(data)
-
-          }
-        );
-
-
-      const result =
-        await response.json();
-
-
-      if(
-        !response.ok ||
-        !result.success
-      ){
-
-        throw new Error(
-          result.error ||
-          "Notification failed"
-        );
-
+      if(!response.ok){
+        throw new Error("Webhook request failed");
       }
 
-
-      leadFormMessage.className =
-        "form-message show success";
-
-
       leadFormMessage.textContent =
-        "Request received — thank you! This demonstration shows how the lead could be passed to the HVAC team for follow-up.";
-
-
+        "Quote request sent! Your details and estimate range were delivered.";
+      leadFormMessage.classList.add("show", "success");
       leadForm.reset();
-
-
-      leadSubmitButton.textContent =
-        "REQUEST SENT";
-
-
-    }
-
-    catch(error){
-
-      console.error(
-        "Lead submission error:",
-        error
-      );
-
-
-      leadFormMessage.className =
-        "form-message show error";
-
-
+    }catch(error){
+      console.error("Lead submission error:", error);
       leadFormMessage.textContent =
-        "The request could not be sent right now. Please try again.";
-
-
-      leadSubmitButton.disabled =
-        false;
-
-
-      leadSubmitButton.textContent =
-        "SEND MY QUOTE REQUEST";
-
+        "There was a problem sending your request. Please try again.";
+      leadFormMessage.classList.add("show", "error");
+    }finally{
+      leadSubmitButton.disabled = false;
+      leadSubmitButton.textContent = "SEND MY QUOTE REQUEST";
     }
+  });
 
-  }
-);
-
-
-updateReplacementFields();
 </script>
 </body>
 </html>
