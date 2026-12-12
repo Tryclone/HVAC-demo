@@ -824,6 +824,69 @@ footer{
 
 </section>
 
+<!-- STANDALONE QUICK LEAD CAPTURE FORM -->
+
+<section class="section wrap" id="quick-lead">
+
+  <div class="section-card">
+
+    <span class="section-label">
+      Instant Lead Alert Demo
+    </span>
+
+    <h2 class="section-title">
+      Need Fast <span>HVAC Service?</span>
+    </h2>
+
+    <p class="section-intro">
+      Leave your contact details below to test how an instant website lead alert fires straight to a contractor's phone.
+    </p>
+
+    <form id="quick-lead-form" class="estimate-form">
+
+      <div class="field-grid">
+
+        <div class="field">
+          <label for="quick-name">Full Name</label>
+          <input id="quick-name" type="text" placeholder="John Doe" required>
+        </div>
+
+        <div class="field">
+          <label for="quick-phone">Phone Number</label>
+          <input id="quick-phone" type="tel" placeholder="(704) 555-0199" required>
+        </div>
+
+        <div class="field full">
+          <label for="quick-service">Service Needed</label>
+          <select id="quick-service" required>
+            <option value="">Select a service</option>
+            <option value="AC Repair">AC Repair</option>
+            <option value="Heating / Furnace Repair">Heating / Furnace Repair</option>
+            <option value="New System / Replacement">New System / Replacement</option>
+            <option value="Maintenance / Tune-Up">Maintenance / Tune-Up</option>
+            <option value="Other HVAC Issue">Other HVAC Issue</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="quick-notes">What's going on with your system?</label>
+          <textarea id="quick-notes" placeholder="Briefly describe the issue or your address..."></textarea>
+        </div>
+
+      </div>
+
+      <button id="quick-submit-button" class="primary-button" type="submit">
+        SEND INSTANT SERVICE ALERT
+      </button>
+
+      <div id="quick-form-message" class="form-message" role="status" aria-live="polite"></div>
+
+    </form>
+
+  </div>
+
+</section>
+
 <!-- FEATURES -->
 
 <section class="test-section wrap">
@@ -1538,9 +1601,55 @@ footer{
     }
   });
 
-  /* HVAC ESTIMATE + LEAD CAPTURE */
-
+  /* MAKE.COM WEBHOOK URL */
   const WEBHOOK_URL = "https://hook.us2.make.com/wepej2kamlqikitg8hzip7iwrknc5bzq";
+
+  /* STANDALONE QUICK LEAD FORM */
+  const quickLeadForm = document.getElementById("quick-lead-form");
+  const quickSubmitButton = document.getElementById("quick-submit-button");
+  const quickFormMessage = document.getElementById("quick-form-message");
+
+  quickLeadForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    quickSubmitButton.disabled = true;
+    quickSubmitButton.textContent = "SENDING...";
+    quickFormMessage.className = "form-message";
+
+    const payload = {
+      name: document.getElementById("quick-name").value.trim(),
+      phone: document.getElementById("quick-phone").value.trim(),
+      service: document.getElementById("quick-service").value,
+      notes: document.getElementById("quick-notes").value.trim() || "No extra notes provided"
+    };
+
+    try{
+      const response = await fetch(WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      if(!response.ok){
+        throw new Error("Webhook request failed");
+      }
+
+      quickFormMessage.textContent =
+        "Alert sent! Check Make.com and your ntfy app.";
+      quickFormMessage.classList.add("show", "success");
+      quickLeadForm.reset();
+    }catch(error){
+      console.error("Quick lead error:", error);
+      quickFormMessage.textContent =
+        "There was a problem sending your alert. Please try again.";
+      quickFormMessage.classList.add("show", "error");
+    }finally{
+      quickSubmitButton.disabled = false;
+      quickSubmitButton.textContent = "SEND INSTANT SERVICE ALERT";
+    }
+  });
+
+  /* HVAC ESTIMATE + LEAD CAPTURE */
 
   const estimateForm = document.getElementById("hvac-estimate-form");
   const serviceField = document.getElementById("service");
